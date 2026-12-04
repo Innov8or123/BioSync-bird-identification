@@ -1,0 +1,25 @@
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Datasets
+data/
+audio_dataset/
+image_dataset/
+sd_images/
+
+# Results and model weights
+results*/
+models/
+*.pt
+*.pth
+*.npy
+*.npz
+
+# Secrets and OS files
+.env
+.DS_Store
+Thumbs.db
