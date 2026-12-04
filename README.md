@@ -166,7 +166,7 @@ Each run saves checkpoints, predictions, per-class metrics, confusion matrices a
 
 ## Authors
 
-Vishruth Shetty, Shlok Yadav, Devika Nair, Sanika Desai and Aparna Bannore  
+Vishruth Shetty, Shlok Yadav, Devika Nair, Sanika Desai and Dr. Aparna Bannore  
 Department of Computer Engineering, SIES Graduate School of Technology, Nerul, India
 
 ## Citation
